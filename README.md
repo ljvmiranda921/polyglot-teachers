@@ -25,6 +25,7 @@ Specifically, we perform a comprehensive analysis of several language models and
 
 ## News
 
+- [2026-12-17] Polyglot Teachers is included in my RISE Research Institutes of Sweden Talk, Language AI for the Edge.
 - [2026-08-20] Polyglot Teachers has been accepted to the main track of EMNLP! See you in Budapest!
 - [2026-07-14] Check out our new [website](https://ljvmiranda921.github.io/polyglot-teachers/) containing our findings.
 - [2026-07-07] We added new human evaluation experiment results in the latest preprint.
